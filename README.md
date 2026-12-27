@@ -1,28 +1,25 @@
-# Neon Dodge — Static Arcade Game
+# Neon Dodge — Space Shooter
 
-A responsive, single-player arcade survival game built with plain HTML, CSS and JavaScript.
+Responsive static arcade shooter built with vanilla HTML, CSS and JavaScript.
 
-## Run locally
-Open `index.html` in a modern browser. No build step or dependencies are required.
+## Features
+- Mobile-first responsive layout and touch controls
+- Spaceship movement and automatic/hold-to-fire shooting
+- Enemy waves and a boss battle in every level
+- Nitro speed boost
+- Collectible upgrades: spread shot, rapid fire, heavy shot, nitro and hull repair
+- Score, lives, level progression and locally saved best score
+- No backend, build step, API key or framework
 
 ## Controls
-- **← / →** or **A / D**: move
-- **P**: pause / resume
-- **Mobile**: drag your ship across the game area
-- **Enter**: start or replay
+- Desktop: Arrow keys / WASD to move, hold Space to shoot, Shift for nitro, P to pause.
+- Mobile: Drag ship to move; hold FIRE to shoot; tap NITRO for a boost.
 
-## Deploy to GitHub Pages
-1. Create a new GitHub repository, for example `neon-dodge`.
-2. Upload `index.html`, `style.css`, `game.js`, and `README.md` to the repository root.
+## GitHub Pages
+1. Create a repository named `neon-dodge`.
+2. Upload `index.html`, `style.css`, `game.js` and `README.md` to the repository root.
 3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select branch **main** and folder **/ (root)**, then save.
-6. Wait for GitHub Pages to publish your site. Your game URL will look like:
-   `https://YOUR-USERNAME.github.io/neon-dodge/`
+4. Select **Deploy from a branch**, choose `main` and `/ (root)`, then Save.
+5. Visit `https://YOUR-USERNAME.github.io/neon-dodge/`.
 
-## Customize
-- Change colors in `:root` in `style.css`.
-- Adjust movement speed and obstacle difficulty in `game.js`.
-- The best score is stored locally in the player's browser using `localStorage`.
-
-No server, API keys, database, or framework required.
+High score is stored in the player's browser using localStorage.
