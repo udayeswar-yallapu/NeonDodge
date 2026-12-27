@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#030817">
+  <title>NEBULA STRIKE — Space Shooter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">✦</span><span>NEBULA <b>STRIKE</b></span></div>
+      <div class="stats">
+        <div><small>SCORE</small><strong id="score">000000</strong></div>
+        <div><small>LEVEL</small><strong id="level">01</strong></div>
+        <div><small>BEST</small><strong id="best">000000</strong></div>
+      </div>
+      <button class="icon-btn" id="pauseBtn" aria-label="Pause"><img src="assets/pause.png" alt=""></button>
+    </header>
+
+    <section class="game-shell">
+      <div class="boss-ui hidden" id="bossUI">
+        <div class="boss-label"><span>WARNING · BOSS INCOMING</span><b id="bossName">HELLFIRE TITAN</b></div>
+        <div class="boss-track"><i id="bossHealth"></i></div>
+      </div>
+      <canvas id="game" width="420" height="740" aria-label="Nebula Strike game area"></canvas>
+      <div class="overlay" id="overlay">
+        <div class="panel">
+          <div class="eyebrow">DEEP SPACE DEFENSE</div>
+          <h1 id="overlayTitle">NEBULA<br><em>STRIKE</em></h1>
+          <p id="overlayText">The galaxy is under attack. Pilot your shuttle, blast the bots and defeat the boss.</p>
+          <button class="primary-btn" id="startBtn">START MISSION <span>▶</span></button>
+          <div class="hint">AUTO-FIRE ON · DRAG TO PILOT · NITRO TO BOOST</div>
+        </div>
+      </div>
+      <div class="mobile-hint" id="mobileHint">DRAG ANYWHERE TO MOVE</div>
+    </section>
+
+    <footer class="controls">
+      <div class="control-note"><span class="live-dot"></span><span>AUTO-FIRE</span><small>Tap & drag to steer</small></div>
+      <button class="nitro-btn" id="nitroBtn"><img src="assets/nitro_button.png" alt="Nitro"><span id="nitroFill"></span></button>
+    </footer>
+    <div class="desktop-help">MOVE: WASD / ARROWS <b>·</b> FIRE: SPACE <b>·</b> NITRO: SHIFT <b>·</b> PAUSE: P</div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
